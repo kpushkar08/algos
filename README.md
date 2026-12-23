@@ -18,7 +18,7 @@ Students and beginners who want to understand how an algorithm works before usin
 ### Statistics and Preprocessing
 | Algorithm | What it does | Notes | Code | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| Pearson's Correlation | Measures straight-line links | [README](./statistics/pearson-correlation/README.md) | - | In progress |
+| Pearson's Correlation | Measures straight-line links | [README](./statistics/pearson-correlation/README.md) | [pearson.c](./statistics/pearson-correlation/pearson.c) | Done |
 | Spearman's Correlation | Compares rankings | - | - | Planned |
 | Z-Score Normalization | Measures distance from the average | - | - | Planned |
 | Min-Max Scaling | Rescales values to a fixed range | - | - | Planned |
@@ -26,7 +26,7 @@ Students and beginners who want to understand how an algorithm works before usin
 ### Association Mining
 | Algorithm | What it does | Notes | Code | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| Apriori | Finds items often bought together | - | - | Planned |
+| Apriori | Finds items often bought together | [README](./association-rules/apriori/README.md) | [apriori.c](./association-rules/apriori/apriori.c) | Done |
 | FP-Growth | Finds frequent item sets using a tree | - | - | Planned |
 
 ### Classification
@@ -60,7 +60,7 @@ Students and beginners who want to understand how an algorithm works before usin
 
 ## How to run
 
-You need a C compiler such as `gcc`.
+You need a C compiler such as `gcc`. Go into an algorithm's folder, compile and run:
 
 ```bash
 cd clustering/kmeans
