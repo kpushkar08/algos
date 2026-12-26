@@ -30,4 +30,19 @@ double predict(double x, double m, double c) {
     return m * x + c;
 }
 
+int main(void) {
+    double x[] = {1, 2, 3, 4, 5};
+    double y[] = {2, 4, 5, 8, 11};
+    int n = sizeof(x) / sizeof(x[0]);
 
+    double m, c;
+    fit_linear_regression(x, y, n, &m, &c);
+
+    printf("Best-fit line: y = %.2fx + (%.2f)\n", m, c);
+
+    double new_x = 6.0;
+    double pred_y = predict(new_x, m, c);
+    printf("Prediction for x = %.1f -> y = %.2f\n", new_x, pred_y);
+
+    return 0;
+}
