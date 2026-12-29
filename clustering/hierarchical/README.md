@@ -45,3 +45,8 @@ If you cut the tree right after **Step 1**, you get **3 clusters**: `{1, 2}`, `{
 If you cut right after **Step 2**, you get **2 clusters**: `{1, 2, 5}`, `{10}`.
 
 ---
+
+## 5. Pros, Cons & Real-World Uses
+* **Pros:** No need to choose **K** upfront; produces a visual tree (dendrogram) showing how groups relate at every level; always gives the same deterministic result.
+* **Cons:** Slow on large datasets ($O(n^3)$ naive or $O(n^2 \log n)$ optimized); once two clusters are merged, the merge cannot be undone.
+* **Real-World Uses:** Grouping genes/species in biology (phylogenetic trees), organizing documents into topic hierarchies, and customer segmentation.
