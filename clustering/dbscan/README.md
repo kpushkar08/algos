@@ -61,3 +61,4 @@ $$|N_\varepsilon(p)| \ge \text{MinPts}$$
 * **Pros:** Doesn't require guessing **K**; finds clusters of any shape (rings, crescents, lines); automatically ignores outliers/noise.
 * **Cons:** Struggles when clusters have very different densities; picking the right $\varepsilon$ and `MinPts` takes some tuning.
 * **Real-World Uses:** Detecting fraud or anomalies, grouping GPS locations into hotspots, and clustering spatial/radar data.
+* 
